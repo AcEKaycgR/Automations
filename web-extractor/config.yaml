@@ -1,0 +1,25 @@
+# Default configuration. Edit as needed or pass overrides on CLI.
+concurrency: 4
+per_domain_concurrency: 1
+request_timeout_s: 30
+navigation_timeout_s: 60
+retry_attempts: 3
+backoff_base_s: 1.5
+jitter: true
+user_agent: "Mozilla/5.0 (compatible; WebExtractor/1.0; +mailto:you@example.com)"
+respect_robots: true
+min_results: 50
+llm:
+  provider: "abstract"
+  model: "<choose-later>"
+  temperature: 0
+  max_tokens: 1500
+persistence:
+  engine: sqlite
+  path: "./state.db"
+logging:
+  level: INFO
+output:
+  base_path: "./output-run"
+  screenshot_desktop: [1280,800]
+  screenshot_mobile: [375,812]

@@ -1,0 +1,21 @@
+playwright>=1.40.0
+pandas
+openpyxl
+python-dotenv
+requests
+beautifulsoup4
+tldextract
+httpx
+sqlalchemy
+alembic
+jsonschema
+rich
+tenacity
+pydantic
+python-multipart
+
+# Web API + optional OpenAI
+fastapi
+uvicorn[standard]
+openai
+pyyaml
